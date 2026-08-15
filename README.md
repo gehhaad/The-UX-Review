@@ -4,7 +4,7 @@ A responsive blog landing page inspired by the Neubrutalism design style, built 
 
 ## Live Demo
 
-()
+(https://gehhaad.github.io/The-UX-Review/)
 
 ## Overview
 
@@ -94,7 +94,7 @@ A two-column section that introduces the community and highlights:
 
 ### Products
 
-![Products View](Order-views.png)
+![Products](screenshots/Order-views.png)
 
 ### Footer
 

@@ -4,7 +4,7 @@ A responsive blog landing page inspired by the Neubrutalism design style, built 
 
 ## Live Demo
 
-(gehhaad.github.io/The-UX-Review/)
+(https://gehhaad.github.io/The-UX-Review/)
 
 ## Overview
 

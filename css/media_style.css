@@ -1,0 +1,187 @@
+@media (max-width: 576px) {
+
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .navbar ul {
+    display: none;
+  }
+
+  .brand-name {
+    font-size: 20px;
+  }
+
+  .product-details {
+    margin: 120px auto;
+    padding: 0 12px;
+  }
+
+  .product-card,
+  .product-info {
+    float: none;
+    width: 100%;
+    padding: 0;
+  }
+
+  .img-inner {
+    min-height: 320px;
+    padding: 12px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .price-current {
+    font-size: 28px;
+  }
+
+  .desc p {
+    font-size: 14px;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .comparison-container {
+    padding: 60px 20px;
+  }
+
+  .comparison-header h2 {
+    font-size: 24px;
+  }
+
+  .comparison-table th,
+  .comparison-table td {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .reviews-section {
+    padding: 0 12px;
+  }
+
+  .rating-summary {
+    width: 100%;
+    margin-right: 0;
+    position: relative;
+  }
+
+  .reviews-list {
+    margin-left: 0;
+  }
+
+  .acc-row {
+    flex-direction: column;
+  }
+
+  .acc-card {
+    width: 100%;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 12px 30px;
+  }
+
+  .product-details {
+    margin: 150px auto;
+    padding: 0 16px;
+  }
+
+  .product-card {
+    width: 100%;
+    padding: 0;
+  }
+
+  .product-info {
+    width: 100%;
+    padding: 0;
+    margin-top: 40px;
+  }
+
+  .comparison-container {
+    padding: 80px 30px;
+  }
+
+  .acc-row {
+    gap: 22px;
+  }
+
+  .acc-card {
+    width: calc(50% - 11px);
+  }
+
+  .rating-summary {
+    float: none;
+    width: 100%;
+    position: relative;
+    margin-bottom: 30px;
+  }
+
+  .reviews-list {
+    margin-left: 0;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 992px) {
+
+  .navbar {
+    padding: 14px 40px;
+  }
+
+  .product-card {
+    width: 60%;
+  }
+
+  .product-info {
+    width: 40%;
+  }
+
+  .acc-card {
+    width: calc(50% - 13px);
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1200px) {
+  .product-details {
+    padding: 0 20px;
+  }
+
+  .comparison-container {
+    padding: 80px 40px;
+  }
+
+  .reviews-section,
+  .accessories-section {
+    padding: 0 20px;
+  }
+}

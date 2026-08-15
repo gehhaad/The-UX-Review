@@ -4,7 +4,7 @@ A responsive blog landing page inspired by the Neubrutalism design style, built 
 
 ## Live Demo
 
-(https://gehhaad.github.io/The-UX-Review/)
+()
 
 ## Overview
 
@@ -69,7 +69,7 @@ A two-column responsive layout containing:
 - Call-to-action button
 - Featured image
 - Decorative shadow effects
-![Hero Section](screenshots/Home.png)
+![Hero Section]()
 
 ### Latest Articles
 
@@ -78,12 +78,12 @@ A two-column layout featuring:
 - Latest article cards
 - Trending articles
 - Categories
-![Latest Articles](screenshots/Table-of-compare.png)
+![Latest Articles]()
 
 ### Authors
 
 A three-column section showcasing the blog's writers with a short description for each author.
-![Authors](screenshots/Customers-opnioins.png)
+![Authors]()
 
 ### Community
 
@@ -92,9 +92,6 @@ A two-column section that introduces the community and highlights:
 - Community benefits
 - Member testimonials
 
-### Products
-
-![Products](screenshots/Order-views.png)
 
 ### Footer
 
@@ -103,7 +100,7 @@ A three-column footer containing:
 - Blog information
 - Category links
 - Newsletter subscription form
-![Footer](screenshots/Footer.png)
+![Footer]()
 
 ## Responsive Design
 

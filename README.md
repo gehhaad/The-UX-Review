@@ -2,6 +2,10 @@
 
 A responsive blog landing page inspired by the Neubrutalism design style, built using pure HTML5 and modern CSS.
 
+## Live Demo
+
+()
+
 ## Overview
 
 The UX Review is a blog landing page developed as part of a Front-End development assignment.
@@ -65,6 +69,7 @@ A two-column responsive layout containing:
 - Call-to-action button
 - Featured image
 - Decorative shadow effects
+![Hero Section](screenshots/Home.png)
 
 ### Latest Articles
 
@@ -73,10 +78,12 @@ A two-column layout featuring:
 - Latest article cards
 - Trending articles
 - Categories
+![Latest Articles](screenshots/Table-of-compare.png)
 
 ### Authors
 
 A three-column section showcasing the blog's writers with a short description for each author.
+![Authors](screenshots/Customers-opnioins.png)
 
 ### Community
 
@@ -85,6 +92,10 @@ A two-column section that introduces the community and highlights:
 - Community benefits
 - Member testimonials
 
+### Products
+
+![Products View](Order-views.png)
+
 ### Footer
 
 A three-column footer containing:
@@ -92,6 +103,7 @@ A three-column footer containing:
 - Blog information
 - Category links
 - Newsletter subscription form
+![Footer](screenshots/Footer.png)
 
 ## Responsive Design
 
@@ -102,4 +114,24 @@ The layout is designed to adapt to different screen sizes using CSS media querie
 The mobile navigation menu uses CSS pseudo-classes such as `:target` and `:has()` to provide menu interaction without relying on JavaScript.
 
 ## Project Structure
+
+```text
+The-UX-Review/
+│
+├── css/
+│   ├── index_style.css
+│   ├── media_style.css
+│   └── all.min.css
+│
+├── images/
+│   └── project images
+│
+├── screenshots/
+│   └── project screenshots
+│
+├── webfonts/
+│   └── font files
+│
+├── index.html
+└── README.md
 
